@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="LUCK Logo">
+  <defs>
+    <linearGradient id="leafGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#217a46" />
+      <stop offset="100%" stop-color="#14522f" />
+    </linearGradient>
+  </defs>
+
+  <!-- Stem curving to the left -->
+  <path d="M 100 115 Q 100 145 92 165 C 88 175 75 178 72 170 C 69 162 78 152 84 142 C 92 128 96 118 97 110 Z"
+        fill="#14522f" stroke="#060a07" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+
+  <!-- Top Leaf -->
+  <path d="M 100 102 C 100 78 128 58 132 38 C 135 22 118 10 100 28 C 82 10 65 22 68 38 C 72 58 100 78 100 102 Z"
+        fill="url(#leafGrad)" stroke="#060a07" stroke-width="6" stroke-linejoin="round" />
+
+  <!-- Right Leaf -->
+  <path d="M 102 100 C 126 100 146 128 166 132 C 182 135 194 118 176 100 C 194 82 182 65 166 68 C 146 72 126 100 102 100 Z"
+        fill="url(#leafGrad)" stroke="#060a07" stroke-width="6" stroke-linejoin="round" />
+
+  <!-- Bottom Leaf -->
+  <path d="M 100 100 C 100 124 72 144 68 164 C 65 180 82 192 100 174 C 118 192 135 180 132 164 C 128 144 100 124 100 100 Z"
+        fill="url(#leafGrad)" stroke="#060a07" stroke-width="6" stroke-linejoin="round" />
+
+  <!-- Left Leaf -->
+  <path d="M 98 102 C 74 102 54 74 34 68 C 18 65 6 82 24 100 C 6 118 18 135 34 132 C 54 128 74 102 98 102 Z"
+        fill="url(#leafGrad)" stroke="#060a07" stroke-width="6" stroke-linejoin="round" />
+
+  <!-- Center subtle depth overlay -->
+  <circle cx="100" cy="101" r="8" fill="#114527" stroke="#060a07" stroke-width="4" />
+</svg>
